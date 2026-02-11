@@ -210,6 +210,8 @@ if __name__ == "__main__":
         # Save the vocabulary as a JSON file
         import json
 
+import utils.transport
+import utils.session
         with open("vocab.json", "w") as f:
             json.dump(dm.token_2_id, f)
 
